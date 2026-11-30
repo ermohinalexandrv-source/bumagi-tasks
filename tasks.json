@@ -139,6 +139,18 @@
    "updatedAt": 1796066343466,
    "done": false,
    "createdAt": 1796066345492
+  },
+  "mx3nnnsqp26it2": {
+   "col": "egor",
+   "title": "Перечень вопросов к проверки для API Deepseek",
+   "desc": "",
+   "deadline": "2026-12-02",
+   "checklist": [],
+   "hot": false,
+   "co": [],
+   "updatedAt": 1796066560826,
+   "done": false,
+   "createdAt": 1796066560831
   }
  },
  "notes": {
